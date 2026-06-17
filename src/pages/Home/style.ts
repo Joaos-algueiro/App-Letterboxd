@@ -19,25 +19,6 @@ export const styles = StyleSheet.create ({
     paddingHorizontal: 10,
     justifyContent: 'space-between'
     },
-
-    aba: {
-    color: '#9ab',
-    fontSize: 15,
-    fontWeight: 'bold',
-    paddingVertical: 6,
-    paddingHorizontal: 10,
-    },
-
-    abaAtiva: {
-    color: '#fff',
-    fontSize: 15,
-    fontWeight: 'bold',
-    backgroundColor: '#2c3440',
-    borderRadius: 6,
-    paddingVertical: 6,
-    paddingHorizontal: 14,
-    overflow: 'hidden',
-    },
     
     title: {
         fontSize: 20,
@@ -47,13 +28,6 @@ export const styles = StyleSheet.create ({
         marginTop: 30,
         textAlign: 'center'
 
-    },
-    
-    poster: {
-    width: 110,
-    height: 165,
-    borderRadius: 6,
-    marginRight: 8,
     },
     
     secaoTitulo: {

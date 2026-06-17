@@ -1,4 +1,4 @@
-import { View, Text, ImageBackground } from "react-native"
+import { View, Text, ImageBackground, KeyboardAvoidingView, Platform } from "react-native"
 import { styles } from './style';
 import fundo from '../../assets/perfectDaysPoster.jpg'
 import { useNavigation } from '@react-navigation/native';
@@ -14,6 +14,9 @@ export const Login = () => {
     const [password, setPassword] = useState('');
     
     return (
+        <KeyboardAvoidingView 
+            style={{ flex: 1 }} 
+            behavior={Platform.OS === 'ios' ? 'padding' : 'height'}>
         <ImageBackground source={fundo} style={styles.fundo}>
             <LinearGradient
                 colors={['transparent', '#14181c']}
@@ -37,5 +40,6 @@ export const Login = () => {
             </Text>
             </LinearGradient>
         </ImageBackground>
+        </KeyboardAvoidingView>
     )
 }
